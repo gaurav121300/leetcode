@@ -14,7 +14,7 @@ public:
 
             maxWater = max(maxWater,area);
 
-            if(height[left] < height[right]) left++;
+            if(height[left] <= height[right]) left++;
             else right--;
         }
         return maxWater;
