@@ -1,4 +1,8 @@
 class Solution {
+    public int maxi(int a , int b){
+        if(a > b) return a;
+        else return b;
+    }
     public int maxArea(int[] height) {
         int left = 0;
         int right = height.length - 1;
@@ -11,7 +15,7 @@ class Solution {
 
             int area = width * ht;
 
-            maxWater = Math.max(maxWater , area);
+            maxWater = maxi(maxWater , area);
 
             if(height[left] < height[right]) 
             left++;
